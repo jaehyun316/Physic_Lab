@@ -1,1 +1,1 @@
-# Physic_Lab
+# Physic_Lab.github.io
